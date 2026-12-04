@@ -46,7 +46,11 @@
 3. Update GitHub repositories with project documentation.
 
 ## Semester 2 – Core Computer Science
-
+### University Subjects
+- Computational Mathematics II
+- Advanced Web Development
+- Data Structures
+- Minor Project I
 ### Core Skills
 - Data Structures: Arrays, Linked Lists, Stacks, Queues and Trees.
 - Python OOP: Classes, Inheritance and File Handling.
@@ -64,7 +68,11 @@
 - GeeksForGeeks – DSA track.
 
   ## Semester 3 – Intermediate
-
+### University Subjects
+- Design and Analysis of Algorithms
+- Java Object-Oriented Programming
+- Digital Logic Design
+- Database Management Systems (DBMS)
 ### Core Skills
 - Databases: MySQL, SQL Joins and Indexes.
 - Web Development: HTML, CSS and JavaScript.
@@ -85,7 +93,11 @@
 - freeCodeCamp Responsive Web Design Certification.
 
   ## Semester 4 – Intermediate-Advanced
-
+### University Subjects
+- Machine Learning
+- Data Analytics
+- Software Engineering
+- Minor Project II
 ### Core Skills
 - Web Framework: Flask or Django.
 - REST API Development.
@@ -105,7 +117,10 @@
 - HackerRank Problem Solving.
 
   ## Semester 5 – Specialisation (Track B: Data Science & AI/ML)
-
+### University Subjects
+- Computer Networks
+- Cloud Computing
+- Operating Systems
 ### Core Skills
 - NumPy
 - Pandas
@@ -125,7 +140,11 @@
 - TensorFlow Developer Certificate.
 
   ## Semester 6 – Industry Ready
-
+### University Subjects
+- Cyber Security
+- Mobile Development
+- Applied Generative AI
+- Minor Project III
 ### Capstone Project
 - Build a major team project with 3–4 members.
 - Work with an industry or faculty mentor.
